@@ -1,12 +1,10 @@
-import java.util.List;
-
-public class Ballet extends MusicalShow{
+public class Ballet extends MusicalShow {
 
     public Person choreographer;
 
-    public Ballet(String title, int duration, Director director, List<Actor> listOfActors, Person musicAuthor,
+    public Ballet(String title, int duration, Director director, Person musicAuthor,
                   String librettoText, Person choreographer) {
-        super(title, duration, director, listOfActors, musicAuthor, librettoText);
+        super(title, duration, director, musicAuthor, librettoText);
         this.choreographer = choreographer;
     }
 }
